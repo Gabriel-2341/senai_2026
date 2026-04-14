@@ -1,0 +1,10 @@
+cd- caminhar entre as pastas;
+dir- diretório das pastas;
+mkdir - criar pastas;
+rmdir - remover pastas vazias;
+rmdir /s - remover pastas cheia
+notepad - abrir arquivo
+ping - ver se outa máquina está ligada
+color - mudar a cor do cmd
+ipconfig - ver as configurações do ip
+type nul - criar arquivos
