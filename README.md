@@ -1,2 +1,1 @@
-# senai_2026
-# senai_2026
+# Bem-Vindo ao GitHub das aulas!
